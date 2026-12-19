@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lab 10 · PHP and MariaDB</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; color: #183744; font: 1rem/1.55 system-ui, sans-serif; }
+    main { width: min(100% - 2rem, 70rem); margin: 0 auto; padding: clamp(1.5rem,4vw,3rem) 0; }
+    header { border-top: 4px solid #0a605b; padding-top: 1.25rem; }
+    small { font-weight: 700; letter-spacing: .12em; color: #0a605b; }
+    h1,h2 { line-height: 1.2; letter-spacing: -.035em; margin: .5rem 0; }
+    h1 { font-size: clamp(2rem,5vw,3.4rem); }
+    h2 { font-size: 1.6rem; }
+    p { color: #415b68; max-width: 76ch; margin: .75rem 0 1.35rem; }
+    picture,img { display: block; width: 100%; }
+    img { border-radius: .65rem; }
+    section { margin-top: 2.5rem; }
+    code { font-size: .95em; color: #0a605b; }
+    @media (max-width: 700px) { picture { max-width: 390px; margin: auto; } }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <small>CPIT-405 &nbsp; / &nbsp; LAB 10 &nbsp; / &nbsp; STATIC PREVIEW</small>
+      <h1>PHP and MariaDB</h1>
+      <p>These screenshots show the Task Manager running locally with sample tasks.
+      To add, search, complete or delete tasks, run the PHP project in the submission ZIP.</p>
+    </header>
+    <picture>
+      <source media="(max-width: 700px)" srcset="tasks-mobile.png">
+      <img src="tasks-desktop.png" alt="Task Manager with a new task form, title search, two pending tasks and one completed task.">
+    </picture>
+    <section>
+      <h2>PHP exercises</h2>
+      <p>The power function handles positive, zero and negative exponents. Professor inherits
+      the name and speech methods from Person and adds a teaching method.</p>
+      <picture>
+        <source media="(max-width: 700px)" srcset="examples-mobile.png">
+        <img src="examples-desktop.png" alt="Power examples including 2 to the power of negative 3, which returns 0.125. Dr. Sara uses inherited methods and teaches PHP.">
+      </picture>
+    </section>
+    <section>
+      <h2>Database connection</h2>
+      <p>The third exercise runs <code>SHOW DATABASES;</code> through PHP's PDO extension.
+      The local page lists the databases visible to the connected account. The names stay private.</p>
+    </section>
+  </main>
+</body>
+</html>
